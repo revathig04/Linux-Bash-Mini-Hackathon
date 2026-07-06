@@ -1,5 +1,5 @@
 
-# CSSP Linux & Bash Mini Hackathon
+# CSSP Linux & Bash Mini Hackathon - 05 JULY 2026
 
 ## About
 This repository contains my solutions for the **CSSP Linux & Bash Mini Hackathon**. The hackathon focused on practicing fundamental Linux commands and basic Bash scripting through hands-on tasks.
@@ -37,6 +37,9 @@ This repository contains my solutions for the **CSSP Linux & Bash Mini Hackathon
 - Bash Shell
 - Git
 - GitHub
+
+## RESULT
+** Secured 2nd Place among the participants **
 
 ## Author
 **Revathi G**
