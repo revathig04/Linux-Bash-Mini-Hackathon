@@ -39,7 +39,7 @@ This repository contains my solutions for the **CSSP Linux & Bash Mini Hackathon
 - GitHub
 
 ## RESULT
-** Secured 2nd Place among the participants **
+**Secured 2nd Place among the participants**
 
 ## Author
 **Revathi G**
